@@ -1,0 +1,7 @@
+Carbon Sequestration Calculator
+================================
+This module will calculate carbon storage in forest areas.
+
+Formula: Carbon stored = Tree biomass × Carbon fraction
+- Average tree biomass per hectare: 150 tons
+- Carbon fraction: 0.5 (50% of biomass is carbon)
